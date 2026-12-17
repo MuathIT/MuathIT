@@ -2,20 +2,24 @@
 
 IT undergraduate at Qassim University (class of 2028), based in Saudi Arabia.
 
-I'm currently focusing on **networking, cloud, and cybersecurity**. After finishing the CompTIA Network+ course, I've been building hands-on labs in Cisco Packet Tracer and getting more comfortable with Linux fundamentals.
+I'm currently focusing on **networking, cloud, and cybersecurity**. I recently completed the CompTIA Network+ course, building hands-on labs in Cisco Packet Tracer along the way, and I'm continuing to strengthen my Linux fundamentals.
 
-Before moving into this track, I worked on software projects with Flutter, Python, and C++ (including launching a mobile app called Creativy). I've moved on from mobile development, and I'm using this GitHub to document my labs and projects going forward.
+Before shifting into this track, I built mobile apps with Flutter and launched **Creativy**, a social platform for showcasing creative work. I've moved on from mobile development, but having that software background helps me understand how apps, backends, and networks connect.
 
 ### Focus & Tools
 
 - **Networking & Systems:** Networking Fundamentals (CompTIA Network+), Cisco Packet Tracer, Linux Fundamentals
-- **Programming:** Python, C++, SQLite, Flutter
+- **Programming & Databases:** Python, C++, SQLite, Dart & Flutter *(prior experience)*, Supabase
 - **Tools:** Git, GitHub
 
 ### Featured Work
 
-- **[networking-labs](https://github.com/MuathIT/networking-labs)**: 6 Cisco Packet Tracer labs covering VLANs, Router-on-a-Stick, multi-department backbone routing, branch office lockdown, and an enterprise setup.
-- **[Python-ATM-Project](https://github.com/MuathIT/Python-ATM-Project)**: Command-line ATM simulator built with Python and SQLite.
+- **[networking-labs](https://github.com/MuathIT/networking-labs):** 4 documented Cisco Packet Tracer labs with topology diagrams and exported device configs covering 802.1Q VLANs, Router-on-a-Stick, DHCP, hub-and-spoke backbone routing, DMZ segmentation, Extended ACLs, an SSH-only Jumpbox, Syslog, SNMP, and SPAN port mirroring.
+- **[Python-ATM-Project](https://github.com/MuathIT/Python-ATM-Project):** Command-line ATM simulator built with Python and SQLite supporting user login, deposits, withdrawals, balance checks, and transaction history.
+
+### Earlier Software Work
+
+- **[Creativy](https://creativy.app)** *(Flutter & Supabase)*: Built and launched a mobile app for sharing creative work, featuring 3D model viewing, real-time chat, voice messages, and notifications.
 
 ### Connect
 
