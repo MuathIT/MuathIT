@@ -21,7 +21,6 @@ Before shifting into this track, I built mobile apps with Flutter and launched *
 ![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=38BDF8)
 ![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 ![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=54C5F8)
-![Dart](https://img.shields.io/badge/Dart-0F172A?style=for-the-badge&logo=dart&logoColor=40C4FF)
 
 **Tools**
 
