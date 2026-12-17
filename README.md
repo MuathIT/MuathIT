@@ -20,6 +20,7 @@ Before shifting into this track, I built mobile apps with Flutter and launched *
 ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=659AD2)
 ![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=38BDF8)
 ![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 ![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=54C5F8)
 
 **Tools**
